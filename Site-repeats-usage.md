@@ -11,7 +11,7 @@ You should read the advanced usage section if you need to directly access the CL
 
 To speedup computations and reduce the memory footprint, site repeats compress identical sites at each node. Please make sure that you understood how CLVs are stored when repeats are disabled (https://github.com/xflouris/libpll/wiki/Computing-the-likelihood-of-a-tree).
 
-Accessing CVLs now requires an additional lookup table. He is an example of how your code should change when enabling repeats.
+Accessing CVLs now requires an additional lookup table. Here are several examples on how your code should change when enabling repeats.
 
 ### Accessing site i at node n
 
@@ -45,7 +45,7 @@ With site repeats:
         printf("%f ", partition->clv[n][i]);
     } 
 
-### Iterate over the uncompressed CLVs
+### Iterate over the uncompressed CLV at node n
 
 Without site repeats:
 
